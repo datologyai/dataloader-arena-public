@@ -14,7 +14,7 @@ dependencies = [
 [project.optional-dependencies]
 data-preparation = [
   "pillow>=13,<14",
-  "pyarrow>=18,<24",
+  "pyarrow>=18,<27",
   "huggingface-hub>=2,<3",
   "tokenizers>=0.23,<0.24",
   "ijson>=3.3,<4",
